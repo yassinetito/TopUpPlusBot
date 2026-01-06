@@ -1,0 +1,120 @@
+{
+  "PUBG Mobile": {
+    "UC 60": {
+      "price": 10.0,
+      "codes": [
+        "PUBG_UC60_CODE2",
+        "PUBG_UC60_CODE3",
+        "PUBG_UC60_CODE3"
+      ]
+    },
+    "UC 325": {
+      "price": 50.0,
+      "codes": [
+        "PUBG_UC325_CODE1",
+        "PUBG_UC325_CODE2"
+      ]
+    },
+    "UC 660": {
+      "price": 100.0,
+      "codes": [
+        "PUBG_UC660_CODE1"
+      ]
+    }
+  },
+  "FREE FIRE": {
+    "150 Diamonds": {
+      "price": 15.0,
+      "codes": [
+        "FF_100DIA_CODE3",
+        "FF_500DIA_CODE2"
+      ]
+    },
+    "700 Diamonds": {
+      "price": 70.0,
+      "codes": [
+        "FF_500DIA_CODE1",
+        "FF_500DIA_CODE2"
+      ]
+    },
+    "1000 Diamonds": {
+      "price": 100.0,
+      "codes": [
+        "FF_1000DIA_CODE1"
+      ]
+    }
+  },
+  "CALL OF DUTY": {
+    "CP 80": {
+      "price": 12.0,
+      "codes": [
+        "COD_CP80_CODE1",
+        "COD_CP80_CODE2"
+      ]
+    },
+    "CP 400": {
+      "price": 55.0,
+      "codes": [
+        "COD_CP400_CODE1"
+      ]
+    }
+  },
+  "MOBILE LEGENDS": {
+    "250 Diamonds": {
+      "price": 25.0,
+      "codes": [
+        "ML_250DIA_CODE1",
+        "ML_250DIA_CODE2"
+      ]
+    },
+    "500 Diamonds": {
+      "price": 45.0,
+      "codes": [
+        "ML_500DIA_CODE1"
+      ]
+    }
+  },
+  "FORTNITE": {
+    "1000 V-Bucks": {
+      "price": 18.0,
+      "codes": [
+        "FN_1000VB_CODE1",
+        "FN_1000VB_CODE2"
+      ]
+    },
+    "2800 V-Bucks": {
+      "price": 45.0,
+      "codes": [
+        "FN_2800VB_CODE1"
+      ]
+    }
+  },
+  "test": {
+    "test1": {
+      "price": 18.0,
+      "codes": [
+        "FN_1000VB_CODE2"
+      ]
+    },
+    "test2": {
+      "price": 45.0,
+      "codes": [
+        "FN_2800VB_CODE1"
+      ]
+    }
+  },
+  "yassine": {
+    "test1": {
+      "price": 13.0,
+      "codes": [
+        "FN_1000VB_CODE2"
+      ]
+    },
+    "test2": {
+      "price": 45.0,
+      "codes": [
+        "FN_2800VB_CODE1"
+      ]
+    }
+  }
+}

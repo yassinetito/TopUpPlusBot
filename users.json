@@ -1,0 +1,26 @@
+{
+  "8192579509": {
+    "email": "Yassine@gmail.com",
+    "password": "12345678",
+    "approved": true,
+    "registered_at": "2025-01-03T15:30:00"
+  },
+  "6509307869": {
+    "email": "test@gmail.com",
+    "password": "000000",
+    "approved": true,
+    "registered_at": "2026-01-03T13:23:31.361232"
+  },
+  "7925006311": {
+    "email": "hichamel@gmail.com",
+    "password": "00000000",
+    "approved": true,
+    "registered_at": "2026-01-04T10:31:42.519824"
+  },
+  "7350778579": {
+    "email": "Yassine@gmail.com",
+    "password": "75a2a2e61700e659a095e005a5738d82dd9de2aab048faeb9d56efc69f074f9e",
+    "approved": true,
+    "registered_at": "2026-01-04T10:40:26.253129"
+  }
+}
